@@ -5,7 +5,7 @@ There are two version of theme right now.
 
 ### Other Customization
 * To fix the rating icon to match with this Dark Theme
-* Replace file pics/star_small.gif with one from [here](https://github.com/atiq-cs/be_themes/tree/master/be-3.1/theme_supplements/pics).
+* Replace file `~/pics/star_small.gif` with one from [here](https://github.com/atiq-cs/be_themes/tree/master/be-3.1/theme_supplements/pics).
 * To change favicon either replace **~/pics/blogengine.ico** or edit favicon url in line 19 of site.master
 
 
