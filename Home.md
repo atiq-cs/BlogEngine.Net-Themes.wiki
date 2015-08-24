@@ -12,4 +12,4 @@ There are two version of theme right now.
     `<link rel="shortcut icon" href="~/pics/blogengine.ico" type="image/x-icon" />`
     
 
-* Additionally, by using admin panel, navigating to ['Active Theme Settings'](https://sa-blog.azurewebsites.net/admin/#/custom/themes) you can change your blog's logo and social links.
+* Additionally, by using admin panel, navigating to 'Active Theme Settings': `www.yourdomain.com/admin/#/custom/themes` you can change your blog's logo and social links.
