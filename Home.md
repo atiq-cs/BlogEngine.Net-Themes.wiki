@@ -6,10 +6,15 @@ There are two version of theme right now.
 ### Other Customization
 * To fix the rating icon to match with this Dark Theme
 * Replace file `~/pics/star_small.gif` with one from [here](https://github.com/atiq-cs/be_themes/tree/master/be-3.1/theme_supplements/pics).
-* To change favicon either replace **~/pics/blogengine.ico** or edit favicon url in line 19 of site.master
+* To change favicon either replace **~/pics/blogengine.ico** or
+edit favicon url and replace ~/pics/blogengine.ico with correct url in every of the following files,
 
+    ~\Custom\Themes\SAOSLabDark\site.master
 
-    `<link rel="shortcut icon" href="~/pics/blogengine.ico" type="image/x-icon" />`
-    
+    ~\admin\editor\page.cshtml
+
+    ~\admin\editor\post.cshtml
+
+    ~\admin\index.cshtml
 
 * Additionally, by using admin panel, navigating to 'Active Theme Settings': `www.yourdomain.com/admin/#/custom/themes` you can change your blog's logo and social links.
